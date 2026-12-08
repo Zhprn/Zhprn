@@ -21,7 +21,7 @@
 
 <h3>GitHub Activity</h3>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Zhprn&bg_color=0D1117&color=8B949E&line=2196F3&point=FFFFFF&area=true&area_color=2196F3&hide_border=true&hide_title=true" width="100%" alt="Activity Graph" />
+<img src="https://github-readme-activity-graph-ecru-rho.vercel.app/graph?username=Zhprn&bg_color=0D1117&color=8B949E&line=2196F3&point=FFFFFF&area=true&area_color=2196F3&hide_border=true&hide_title=true" width="100%" alt="Activity Graph" />
 
 <br/><br/>
 
